@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Navbar styling */
+    .nav {
+      background-color: #212121;
+      height: 54px;
+      text-align: center;
+    }
+
+    .nav a {
+      text-decoration: none;
+      padding: 8px 15px;
+      font-size: large;
+      color: white;
+      border-left: 2px solid white;
+    }
+
+    .nav a:first-child {
+      border: none; /* remove line before first link */
+    }
+
+    /* Sidebar styling */
+    .sidebar {
+      background-color: #f0f0f0;
+      width: 40vh;              
+      vertical-align: top;
+      text-align: center;       
+      padding: 10px;
+      height: 100vh;
+    }
+
+    .sidebar a {
+      display: block;   /* vertical links */
+      font-size: 16px;
+      text-decoration: none;
+      color: black;
+      padding: 8px 0;
+    }
+
+    .sidebar a:hover {
+      background-color: #ddd;
+      color: blue;
+    }
+
+    /* Content area */
+    .content {
+      padding: 20px;
+    }
+
+    .content img {
+      max-width: 100%; /* make image responsive */
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <table width="100%">
+    <!-- Navigation Bar -->
+    <tr>
+      <td colspan="2" class="nav">
+        <a href="#">Home</a>
+        <a href="#">Development</a>
+        <a href="#">Services</a>
+        <a href="#">Pricing</a>
+        <a href="#">Join Us</a>
+        <a href="#">Contact Us</a>
+      </td>
+    </tr>
+
+    <!-- Sidebar + Content -->
+    <tr>
+      <!-- Sidebar -->
+      <td class="sidebar">
+        <a href="#">HTML</a>
+        <a href="#">CSS</a>
+        <a href="#">JavaScript</a>
+        <a href="#">React</a>
+      </td>
+
+      <!-- Content Area -->
+      <td class="content">
+        <img src="FSD/HTML/assignment 1/photo.jpg">
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" style="background-color: #212121; text-align:center; color:white; padding:10px;">
+        <p>2025 © Parth Sharma</p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
